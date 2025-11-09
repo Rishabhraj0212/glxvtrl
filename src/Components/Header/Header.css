@@ -1,0 +1,15 @@
+.header{
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.header h1{
+    font-size: 50px
+}
+
+header p{
+    text-align: center;
+}

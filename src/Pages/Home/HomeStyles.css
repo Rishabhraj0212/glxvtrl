@@ -1,0 +1,312 @@
+/* ***********************Hero Section************************** */
+
+
+.hero video {
+    width: 100%;
+    height: 100vh;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hero .content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+}
+
+.hero .content .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+/* .hero .content .buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+} */
+.hero .content h1 {
+    font-size: 50px;
+}
+
+
+.hero .content .buttons a {
+    padding: 10px 40px;
+    background-color: transparent;
+    border: 1px solid white;
+}
+
+
+/* ***********************About Section************************** */
+
+.about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 50px;
+}
+
+.about img {
+    height: 500px;
+
+}
+
+.about .content {
+    display: flex;
+    justify-content: center;
+    align-items: column;
+    gap: 20px;
+}
+
+.about .content p {
+    line-height: 30px;
+}
+
+@media(max-width:1300px) {
+    .about {
+        gap: 30px;
+        padding: 30px 60px;
+    }
+}
+
+@media(max-width:1100px) {
+    .about {
+        flex-wrap: wrap;
+    }
+
+    .about img {
+        width: 100%;
+        height: auto;
+    }
+
+    .about .content {
+        align-items: center;
+    }
+
+    .about .content p {
+        line-height: 25px;
+        text-align: center;
+    }
+
+}
+
+/* ***********************Service Section************************** */
+
+.service {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 50px;
+    flex-direction: column;
+}
+
+.service img {
+    height: 500px;
+    width: auto;
+    flex-shrink: 0;
+    margin: 0 10px;
+    border-radius: 8px;
+}
+
+.service .content {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    flex-wrap: nowrap;
+    width: 100%;
+    max-width: 100%;
+}
+
+.service .content {
+    scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for cleaner look */
+.service .content::-webkit-scrollbar {
+    display: none;
+}
+
+.service .content {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Scroll buttons overlay */
+.service{
+    position: relative;
+}
+
+.service .content{
+    padding: 0 60px; /* space for overlay buttons */
+}
+
+.service-scroll-btn{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.4);
+    border: none;
+    padding: 8px;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000000000; /* raise above other UI (navbar had a very large z-index) */
+}
+
+/* visually indicate disabled buttons and prevent clicks */
+.service-scroll-btn[disabled]{
+    opacity: 0.45;
+    pointer-events: none;
+}
+
+.service-scroll-btn.left{
+    left: 12px;
+}
+
+.service-scroll-btn.right{
+    right: 12px;
+}
+
+@media(max-width:700px){
+    .service img{ height: 220px }
+    .service .content{ padding: 0 20px }
+    .service-scroll-btn{ display: none }
+}
+
+@media(max-width:1300px) {
+    .service {
+        gap: 30px;
+        padding: 30px 60px;
+    }
+}
+
+@media(max-width:1100px) {
+    .service {
+        flex-wrap: wrap;
+    }
+
+    .service img {
+        width: auto;
+        height: 300px;
+    }
+
+    .service .content {
+        align-items: center;
+        overflow-x: scroll;
+    }
+}
+
+/* ***********************Call to action Section************************** */
+
+.call-to-action {
+    width: 100%;
+    height: 300px;
+    background-color: #080808;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    flex-direction: column;
+}
+
+.call-to-action h2{
+    font-size: 40px;
+}
+
+/* ***********************modal.js************************** */
+
+
+.overlay {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  z-index: 999999999;
+}
+
+.modal {
+  background-color: #222;
+  color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  max-width: 600px;
+  width: fit-content;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+/* ***********************Faq************************** */
+
+.faq {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    line-height: 1.6;
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.faq-question h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    text-align: left;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    opacity: 0;
+    text-align: left;
+}
+
+.faq-answer.show {
+    max-height: 500px;
+    opacity: 1;
+    margin-top: 15px;
+}
+
+.faq-item.active {
+    background: rgba(255, 255, 255, 0.1);
+}
